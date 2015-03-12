@@ -21,10 +21,22 @@ This program receives two numbers of single digit, and print difference of two n
     out C
 
 ## Commands
+Commands are currently case-insensitive, but it is recommended to write keywords in lowercase.
+
+Each lines are trimmed before being parsed; so indentations are not important.
 
 ### Constants and Variables
+A constant can be specified in three ways.
+* Decimals: `123`
+* Hexadecimals: `0x7B`
+* ASCII Characters: `"{"` or `'{'`
+
+A variable is identified by `[A-Za-z][A-Za-z0-9_]*`. For example, `Hello`, `A103` or `Foo_bar42` is a valid name for a variable, but `3_14` or `_tmp` is not a valid name. (Variable names using `$`, `.`, or `:`, or variable names starting with `_` might be permitted in future, but currently those names are reserved for compilers or internal use.)
 
 ### Arithmetic Operations
+`add A B C` means "A = B + C", and `add A B` means `A += B`. Constants can be appeared in place of `B` or `C`.
+
+`sub`, `mul`, `div`, and `mod` are defined similarly. (`div` is integer division.)
 
 ### Memory Operations
 
