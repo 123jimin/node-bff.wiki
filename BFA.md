@@ -34,10 +34,20 @@ A constant can be specified in three ways.
 A variable is identified by `[A-Za-z][A-Za-z0-9_]*`. For example, `Hello`, `A103` or `Foo_bar42` is a valid name for a variable, but `3_14` or `_tmp` is not a valid name. (Variable names using `$`, `.`, or `:`, or variable names starting with `_` might be permitted in future, but currently those names are reserved for compilers or internal use.)
 
 ### Arithmetic Operations
-`add A B C` means "A = B + C", and `add A B` means `A += B`. Constants can be appeared in place of `B` or `C`.
+`add A B C` means "A = B + C", and `add A B` means "A += B". Constants can be appeared in place of `B` or `C`.
 
 `sub`, `mul`, `div`, and `mod` are defined similarly. (`div` is integer division.)
 
 ### Memory Operations
+`set A B` means "A = B".
+
+`load A B` set value of `A` to the value stored in the cell of memory with address `B`.
+
+`store A B` set value of the cell of the memory with addres `B` to the value of `A`.
 
 ### Branches and Loops
+
+### I/O
+`in A` inputs a value to `A`.
+
+`out A` printss the value of `A`.
