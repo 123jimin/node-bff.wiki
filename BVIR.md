@@ -1,0 +1,1 @@
+**BVIR** is an IR for BF Assembly; instead of moving pointers directly, variables can be described in BVIR.
