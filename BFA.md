@@ -46,8 +46,24 @@ A variable is identified by `[A-Za-z][A-Za-z0-9_]*`. For example, `Hello`, `A103
 `store A B` set value of the cell of the memory with addres `B` to the value of `A`.
 
 ### Branches and Loops
+`if`, `while`, and ` can be used to make branches and loops.
+
+`if <condition>` means "if following `<condition>` meet, execute following block". An `if` block's end is denoted by `end` or `end if`. `while` is similar.
+
+There can be various conditions in `<condition>`.
+
+`true`, `false`: always true or false.
+
+`val A`: true if `A` is nonzero.
+
+`not A`: true if `A` is zero.
+
+`lt A B`: true if `A < B`. `le`, `gt`, `ge`, `eq`, `ne` are similar.
 
 ### I/O
 `in A` inputs a value to `A`.
 
 `out A` printss the value of `A`.
+
+### Memory Allocation Constraints
+TBD.
