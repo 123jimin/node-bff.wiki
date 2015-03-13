@@ -63,7 +63,7 @@ There can be various conditions in `<condition>`.
 ### I/O
 `in A` inputs a value to `A`.
 
-`out A` printss the value of `A`.
+`out A` prints the value of `A`.
 
 ### Memory Allocation Constraints
 TBD.
