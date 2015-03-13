@@ -1,1 +1,1 @@
-**BVIR** is an IR for [BF Assembly](BFA); instead of moving pointers directly, variables can be described in BVIR.
+**BVIR** is an IR for [BFA](BFA); instead of moving pointers directly, variables can be described in BVIR.
