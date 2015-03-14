@@ -1,0 +1,1 @@
+**BMIR** is the internal representation of a [Brainfuck macro](http://www.cs.tufts.edu/~couch/bfmacro/bfmacro/) code.
